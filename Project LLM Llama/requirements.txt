@@ -1,0 +1,7 @@
+langchain-groq
+langchain-core
+python-dotenv
+chromadb
+pandas
+uuid
+langchain
